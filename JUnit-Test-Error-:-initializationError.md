@@ -1,3 +1,6 @@
+JUnit Test Error : initializationError(org.junit.runner.manipulation.Filter)
+java.lang.Exception: No tests found matching
+
 在一个测试类中，带有@Test注解的测试方法不能是下列形式<br>
 1.有返回值<br>
 2.带有参数<br>
